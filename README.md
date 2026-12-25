@@ -2,7 +2,7 @@
 
 I'm an AI Solutions Consultant and AI Engineer in Munich. I work on computer vision, robotics and generative AI, and I like taking an idea all the way to something people can test.
 
-**[Portfolio](https://nivishaagandhi.github.io/nivisha-portfolio/)** · **[CV (English)](https://nivishaagandhi.github.io/nivisha-portfolio/assets/Nivisha_Gandhi_CV.pdf)** · **[Lebenslauf (Deutsch)](https://nivishaagandhi.github.io/nivisha-portfolio/assets/Nivisha_Gandhi_Lebenslauf.pdf)** · **[LinkedIn](https://www.linkedin.com/in/nivishaagandhi)**
+**[Portfolio](https://nivishaagandhi.github.io/)** · **[CV (English)](https://nivishaagandhi.github.io/assets/Nivisha_Gandhi_CV.pdf)** · **[Lebenslauf (Deutsch)](https://nivishaagandhi.github.io/assets/Nivisha_Gandhi_Lebenslauf.pdf)** · **[LinkedIn](https://www.linkedin.com/in/nivishaagandhi)**
 
 ## Projects
 
